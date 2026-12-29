@@ -8,4 +8,3 @@ elif Heure >= 20 and  Heure <= 23:
         print(f"{Prix * 1.5:.2f} DH")
 else :
     print("erreur")
-
